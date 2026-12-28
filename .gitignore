@@ -1,0 +1,6 @@
+*.npz
+rmd17/
+rmd17.tar.bz2
+.venv/
+.ipynb_checkpoints/
+.DS_Store
